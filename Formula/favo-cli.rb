@@ -8,25 +8,25 @@ class FavoCli < Formula
   # Each release file is one gzipped binary, which Homebrew unpacks by itself.
   on_macos do
     on_arm do
-      url "https://github.com/irwinarruda/favo-cli/releases/download/v0.21.0/favo-darwin-arm64.gz"
-      sha256 "934fcf761e36605a6fc1aa99f2c8f2e6dd939b738451c2085fd8214b7d93b443"
+      url "https://github.com/irwinarruda/favo-cli/releases/download/v0.22.0/favo-darwin-arm64.gz"
+      sha256 "53e0f658ff8503c8547146744969ebe47ef21dbf1d0487f50a242fb4d24869cd"
     end
 
     on_intel do
-      url "https://github.com/irwinarruda/favo-cli/releases/download/v0.21.0/favo-darwin-x64.gz"
-      sha256 "b33762d82584f77b5f64373c95d542785077b7590652cb4e2689298d922ff0e8"
+      url "https://github.com/irwinarruda/favo-cli/releases/download/v0.22.0/favo-darwin-x64.gz"
+      sha256 "fb0247c1034a194861b299f34e9ef33c7b6be412287dc628c3c6aef555cb3685"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/irwinarruda/favo-cli/releases/download/v0.21.0/favo-linux-arm64.gz"
-      sha256 "3da694307acfd4503c03bb0fa71be495e4990ed2e8ec8daa82a96288e556c1dd"
+      url "https://github.com/irwinarruda/favo-cli/releases/download/v0.22.0/favo-linux-arm64.gz"
+      sha256 "9d7f57d405b75519b69876487342a7c16b57ab8005a490bbd17db0e17b34521d"
     end
 
     on_intel do
-      url "https://github.com/irwinarruda/favo-cli/releases/download/v0.21.0/favo-linux-x64.gz"
-      sha256 "e46a5ae0cae3ce611e0b24fe31fe7970e4908924c8a1bb135d6895b00034221e"
+      url "https://github.com/irwinarruda/favo-cli/releases/download/v0.22.0/favo-linux-x64.gz"
+      sha256 "0d0ac3c4d33aaefe0c7fd54f0c3581d38dca555bc74035adefce214667616a90"
     end
   end
 
